@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 VERSION = (0, 3, 0, "a", 1) # following PEP 386
 DEV_N = 9
 
