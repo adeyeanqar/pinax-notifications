@@ -8,3 +8,5 @@ MANIFEST
 *.egg
 docs/_build/
 htmlcov/
+config.bat
+node_modules
