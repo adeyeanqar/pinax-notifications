@@ -10,3 +10,5 @@ MANIFEST
 docs/_build/
 htmlcov/
 .eggs/
+config.bat
+node_modules
